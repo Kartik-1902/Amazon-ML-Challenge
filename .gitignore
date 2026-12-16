@@ -1,0 +1,12 @@
+data/
+Data/
+images/
+cache/
+cache_testing/
+models/
+submission/
+submissions/
+__pycache__/
+*.pyc
+.env
+test_out.csv

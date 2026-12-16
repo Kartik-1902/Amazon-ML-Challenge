@@ -1,0 +1,21 @@
+# Core (model_v3.py, model_v2.py)
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+optuna
+torch
+torchvision
+pillow
+tqdm
+
+# model_v2.py (word2vec text option)
+gensim
+
+# model.py (v1)
+catboost
+sentence-transformers
+
+# montior.py / monitor.py
+psutil
